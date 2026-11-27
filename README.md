@@ -1,0 +1,2 @@
+# Baseline-lattice-pricing-parity-and-Greeks-constant-volatility-
+This project establishes the constant-volatility pricing baseline under the Black–Scholes framework, using initial asset price  S 0 = 100 , at-the-money strike price  K ATM = 100 , risk-free interest rate  r = 5 % , time to maturity  T = 3  months, and volatility  σ = 20 % . Then, option prices are computed using binomial and trinomial tree models.
